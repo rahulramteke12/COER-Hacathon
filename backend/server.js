@@ -23,7 +23,7 @@ const app = express();
 // CORS Configuration: allow dev origins or all in development for convenience
 if (process.env.NODE_ENV === 'production') {
   const allowedOrigins = [
-    'https://your-production-domain.com'
+    'https://coer-hacathon.onrender.com'
   ];
   app.use(cors({
     origin: (origin, callback) => {
